@@ -2,7 +2,7 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 #DATA_DIR = PROJECT_DIR / "data"
-#ARTIFACTS_DIR = PROJECT_DIR / "artifacts"
+#ARTIFACTS_DIR = PROJECT_ROOT / "artifacts"
 
 # PDF input path
 PDF_PATH = PROJECT_ROOT / "data" / "sebi_regulations.pdf"
@@ -20,7 +20,7 @@ FOOTNOTE_BOTTOM_FRACTION = 0.80
 #PDF_PATH = DATA_DIR / "sebi_lodr_regulations_2015.pdf"
 
 #RAW_JSON_PATH = ARTIFACTS_DIR / "raw_pages.json"
-#STRUCTURED_JSON_PATH = ARTIFACTS_DIR / "structured_document.json"
+STRUCTURED_JSON_PATH = PROJECT_ROOT / "data" / "processed" / "structured_document.json"
 #CHUNKS_JSON_PATH = ARTIFACTS_DIR / "chunks.json"
 #FAISS_INDEX_PATH = ARTIFACTS_DIR / "sebi.index"
 #INDEX_INFO_PATH = ARTIFACTS_DIR / "index_info.json"
