@@ -26,7 +26,7 @@ CHUNKS_JSON_PATH = PROJECT_ROOT / "artifacts" / "chunks.json"
 #INDEX_INFO_PATH = ARTIFACTS_DIR / "index_info.json"
 
 # Good small starting model. For stronger retrieval, test BAAI/bge-base-en-v1.5.
-#EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
+EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 
 # Chunking is character-based to avoid an extra tokenizer dependency.
 CHUNK_SIZE = 2200
