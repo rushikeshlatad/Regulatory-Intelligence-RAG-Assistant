@@ -21,7 +21,7 @@ FOOTNOTE_BOTTOM_FRACTION = 0.80
 
 #RAW_JSON_PATH = ARTIFACTS_DIR / "raw_pages.json"
 STRUCTURED_JSON_PATH = PROJECT_ROOT / "data" / "processed" / "structured_document.json"
-#CHUNKS_JSON_PATH = ARTIFACTS_DIR / "chunks.json"
+CHUNKS_JSON_PATH = PROJECT_ROOT / "artifacts" / "chunks.json"
 #FAISS_INDEX_PATH = ARTIFACTS_DIR / "sebi.index"
 #INDEX_INFO_PATH = ARTIFACTS_DIR / "index_info.json"
 
@@ -29,8 +29,8 @@ STRUCTURED_JSON_PATH = PROJECT_ROOT / "data" / "processed" / "structured_documen
 #EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 
 # Chunking is character-based to avoid an extra tokenizer dependency.
-#CHUNK_SIZE = 2200
-#CHUNK_OVERLAP = 250
+CHUNK_SIZE = 2200
+CHUNK_OVERLAP = 250
 
 # Lines in the bottom region that look like numbered amendment footnotes
 # are retained separately rather than mixed into the main provision text.
